@@ -1,0 +1,2 @@
+You can view the website thru here
+http://127.0.0.1:5000/students
