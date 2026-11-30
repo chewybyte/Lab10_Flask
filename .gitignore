@@ -9,3 +9,6 @@ instance/
 
 instance/
 *.db
+
+**/static/uploads/
+
